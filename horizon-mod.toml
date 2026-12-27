@@ -1,0 +1,9 @@
+id = "realisticdrops"
+name = "真实掉落"
+version = "0.1.2"
+description = "真实掉落：掉落物平躺地面不再旋转浮动；关闭自动拾取，右键手动拾取（潜行右键拾取附近同类）；疾跑投掷更远。"
+authors = ["ranrui151"]
+api = "0.2"
+side = "both"
+capabilities = ["registries"]
+wasm_memory_mib = 128
